@@ -1,9 +1,10 @@
 body{
-
-  font-family: "Bungee", sans-serif;
+    background-image: url("assests/1200x700_FmsRELBlbHB5vpXIiDG5IpdIrQbeIHmZkGYG9gb3.jpg");
+    background-size: cover;
+    font-family: "Bungee", sans-serif;
   font-weight: 400;
   font-style: normal;
-}
+
 
 
 h1{
@@ -12,4 +13,5 @@ h1{
 
 h2{
     color: navy
+}
 }
